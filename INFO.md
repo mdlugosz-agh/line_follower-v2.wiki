@@ -1,1 +1,0 @@
-Camera linie follower based on article [Camera-based line following with Tensorflow — Part II](https://medium.com/@david.dudas/camera-based-line-following-with-tensorflow-part-ii-c827eb3a7e4c)
